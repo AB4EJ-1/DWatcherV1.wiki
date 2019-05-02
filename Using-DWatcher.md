@@ -17,3 +17,5 @@ Welcome to the DWatcherV1 wiki!
 -The Status box shows what the program is doing. If "Contacting server" appears and stays there, you may not have a good Internet connection or, you have specified and invalid data source.
 
 If you see a negative value for "Minutes Since Last Heard" it probably means a difference between your PC's clock and the source clock.
+
+[https://dxdisplay.caps.ua.edu/Software/installing%20and%20using%20dwatcher.htm](https://dxdisplay.caps.ua.edu/Software/installing%20and%20using%20dwatcher.htm)
